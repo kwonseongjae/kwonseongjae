@@ -13,7 +13,9 @@ END = '<!-- BLOG-POST-LIST:END -->'
 
 
 def build_list(data):
-    items = ET.fromstring(data).findall('./channel/item')[:5]
+    # 소개 같은 블로그 페이지(/pages/...)는 글이 아니므로 목록에서 뺀다.
+    items = [i for i in ET.fromstring(data).findall('./channel/item')
+             if not urlsplit((i.findtext('link') or '').strip()).path.startswith('/pages/')][:5]
     if not items:
         raise ValueError('RSS에 공개 글이 없어 기존 목록을 보존합니다')
     lines = []

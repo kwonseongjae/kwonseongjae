@@ -22,6 +22,13 @@ class FeedTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             update_readme('소개만 있습니다', '새 글')
 
+    def test_blog_page_links_are_skipped_not_fatal(self):
+        item = lambda t, l: f'<item><title>{t}</title><link>{l}</link><pubDate>Fri, 20 Nov 2026 12:00:00 +0900</pubDate></item>'
+        data = '<rss><channel>' + item('소개', 'https://jacks-aiblog.tistory.com/pages/about') + item('글', 'https://jacks-aiblog.tistory.com/8') + '</channel></rss>'
+        result = build_list(data)
+        self.assertIn('/8)', result)
+        self.assertNotIn('pages/about', result)
+
 
 if __name__ == '__main__':
     unittest.main()

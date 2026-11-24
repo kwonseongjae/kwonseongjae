@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
-- [AI 코딩 도구 권한 처음 설정하기: 파일을 만들기 전에 물어보게 하는 법](https://jacks-aiblog.tistory.com/7) <sub>2026-11-19</sub>
-- [AGENTS.md와 CLAUDE.md 처음 쓰기: 어떤 파일을 읽는지 직접 확인하는 법](https://jacks-aiblog.tistory.com/6) <sub>2026-11-18</sub>
-- [Claude Code 처음 설정하기: Windows와 WSL 명령을 섞지 않는 법](https://jacks-aiblog.tistory.com/5) <sub>2026-11-17</sub>
-- [Codex 처음 쓸 때: 설치&amp;middot;로그인&amp;middot;작업 폴더부터 확인하는 법](https://jacks-aiblog.tistory.com/4) <sub>2026-11-16</sub>
-- [AI 에이전트란? 챗봇과 다른 점과 처음 맡길 일 3가지](https://jacks-aiblog.tistory.com/3) <sub>2026-11-15</sub>
+- [Claude Code 모델별 특징 비교: 같은 작업 세 가지를 haiku&amp;middot;sonnet&amp;middot;opus&amp;middot;fable로 두 번씩 돌린 기록](https://jacks-aiblog.tistory.com/13) <sub>2026-11-24</sub>
+- [AI 코딩 모델 선택 기준: 같은 버그 수정을 여러 모델로 돌려 본 결과](https://jacks-aiblog.tistory.com/12) <sub>2026-11-23</sub>
+- [Claude Code 스킬 설치: 어떤 상황에 어떤 스킬을 설치할까, 문서 작업&amp;middot;화면 디자인&amp;middot;개발 절차&amp;middot;코드 줄이기&amp;middot;한글 윤문 다섯 가지](https://jacks-aiblog.tistory.com/11) <sub>2026-11-22</sub>
+- [Claude Code 스킬 만들기: SKILL.md 하나를 Codex와 Claude Code에서 같이 써 본 결과](https://jacks-aiblog.tistory.com/10) <sub>2026-11-21</sub>
+- [Codex와 Claude Code 비교: 같은 버그 수정을 맡겨 보고 설정 차이까지 정리](https://jacks-aiblog.tistory.com/8) <sub>2026-11-20</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>
