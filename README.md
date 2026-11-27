@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
+- [스킬이 안 불릴 때 점검하는 순서: 위치&amp;middot;파일 이름&amp;middot;머리글&amp;middot;설명&amp;middot;호출 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/16) <sub>2026-11-27</sub>
 - [Codex exec MCP enabled인데 approval required가 뜰 때 &amp;middot; 도구별 승인 설정](https://jacks-aiblog.tistory.com/15) <sub>2026-11-26</sub>
 - [Codex exec MCP enabled인데 approval required가 뜰 때](https://jacks-aiblog.tistory.com/14) <sub>2026-11-25</sub>
 - [Claude Code 모델별 특징 비교: 같은 작업 세 가지를 haiku&amp;middot;sonnet&amp;middot;opus&amp;middot;fable로 두 번씩 돌린 기록](https://jacks-aiblog.tistory.com/13) <sub>2026-11-24</sub>
 - [AI 코딩 모델 선택 기준: 같은 버그 수정을 여러 모델로 돌려 본 결과](https://jacks-aiblog.tistory.com/12) <sub>2026-11-23</sub>
-- [Claude Code 스킬 설치: 어떤 상황에 어떤 스킬을 설치할까, 문서 작업&amp;middot;화면 디자인&amp;middot;개발 절차&amp;middot;코드 줄이기&amp;middot;한글 윤문 다섯 가지](https://jacks-aiblog.tistory.com/11) <sub>2026-11-22</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>
