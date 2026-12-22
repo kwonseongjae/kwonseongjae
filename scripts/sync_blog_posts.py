@@ -24,7 +24,11 @@ def build_list(data):
         p = urlsplit(link)
         if p.scheme != 'https' or p.netloc != BLOG or p.query or p.fragment or not re.fullmatch(r'/[1-9][0-9]*', p.path):
             raise ValueError('새 블로그의 공개 글 주소가 아닙니다')
-        title = ' '.join((item.findtext('title') or '').split())
+        # 티스토리 RSS는 제목을 여러 번 인코딩하므로 더 바뀌지 않을 때까지 푼다.
+        title = item.findtext('title') or ''
+        while (decoded := html.unescape(title)) != title:
+            title = decoded
+        title = ' '.join(title.split())
         if not title:
             raise ValueError('글 제목이 없습니다')
         title = html.escape(title.replace('\\', '\\\\').replace('[', '\\[').replace(']', '\\]'))

@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
-- [스킬이 안 불릴 때 점검하는 순서: 위치&amp;middot;파일 이름&amp;middot;머리글&amp;middot;설명&amp;middot;호출 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/16) <sub>2026-11-27</sub>
-- [Codex exec MCP enabled인데 approval required가 뜰 때 &amp;middot; 도구별 승인 설정](https://jacks-aiblog.tistory.com/15) <sub>2026-11-26</sub>
+- [CLAUDE.md·AGENTS.md 지침 파일이 적용 안 될 때 점검하는 순서: 이름·위치·크기·요청을 하나씩 바꿔 표식 한 줄로 확인한 기록](https://jacks-aiblog.tistory.com/17) <sub>2026-12-22</sub>
+- [스킬이 안 불릴 때 점검하는 순서: 위치·파일 이름·머리글·설명·호출 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/16) <sub>2026-11-27</sub>
+- [Codex exec MCP enabled인데 approval required가 뜰 때 · 도구별 승인 설정](https://jacks-aiblog.tistory.com/15) <sub>2026-11-26</sub>
 - [Codex exec MCP enabled인데 approval required가 뜰 때](https://jacks-aiblog.tistory.com/14) <sub>2026-11-25</sub>
-- [Claude Code 모델별 특징 비교: 같은 작업 세 가지를 haiku&amp;middot;sonnet&amp;middot;opus&amp;middot;fable로 두 번씩 돌린 기록](https://jacks-aiblog.tistory.com/13) <sub>2026-11-24</sub>
-- [AI 코딩 모델 선택 기준: 같은 버그 수정을 여러 모델로 돌려 본 결과](https://jacks-aiblog.tistory.com/12) <sub>2026-11-23</sub>
+- [Claude Code 모델별 특징 비교: 같은 작업 세 가지를 haiku·sonnet·opus·fable로 두 번씩 돌린 기록](https://jacks-aiblog.tistory.com/13) <sub>2026-11-24</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>

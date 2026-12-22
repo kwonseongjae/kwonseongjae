@@ -29,6 +29,14 @@ class FeedTests(unittest.TestCase):
         self.assertIn('/8)', result)
         self.assertNotIn('pages/about', result)
 
+    def test_double_encoded_titles_become_plain_characters(self):
+        # 티스토리 RSS는 제목을 두 번 인코딩해 보내기도 한다.
+        for raw in ['이름&amp;amp;middot;위치', '이름&amp;middot;위치', '이름·위치']:
+            with self.subTest(raw=raw):
+                self.assertIn('[이름·위치]', build_list(self.feed().replace('학습 [예제]', raw)))
+        result = build_list(self.feed().replace('학습 [예제]', '&amp;amp;lt;b&amp;amp;gt; &amp;amp;#91;x&amp;amp;#93;'))
+        self.assertIn('&lt;b&gt; \\[x\\]', result)
+
 
 if __name__ == '__main__':
     unittest.main()
