@@ -77,17 +77,23 @@ code:    github.com/kwonseongjae/ai-blog-automation
 <h3 align="center">🚀 Projects</h3>
 
 <p align="center">
-<b>💡 LED 부품 검색·견적 플랫폼 및 전문상담 챗봇</b><br>
-회사 프로젝트 · 2026.05~현재 · 3명 팀 · 기획·풀스택·챗봇·검증 담당<br>
-118개 제조사 · 사양 정답 23→97/100 · 통계 38→110/110 · 질문당 1.3원<br>
-<sub>Next.js · TypeScript · MySQL · OpenAI API · Function Calling · Jest</sub>
+<b>💡 LED 제품 검색·상담 챗봇</b><br>
+회사 프로젝트 · 2026.05~현재 · 3명 팀 · 검색 화면·API·DB 조회 도구·평가 담당<br>
+사양 100문항 정답 23→97건·오답 12→0건 · 통계 110문항 정답 38→110건 · 미분류 제품 646→503개<br>
+<sub>Next.js · TypeScript · MySQL · Function Calling · Jest</sub>
 </p>
 
 <p align="center">
-<b>🎥 실시간 인물 분리·합성 시스템</b><br>
-회사 프로젝트 · 2024.06~2025.12 · 4명 팀 · 학습 서버·모델 학습·추론·앱 담당<br>
-HD USB·FHD 모바일/TCP 30fps · 자동 라벨 10,037쌍 · 평균 정밀도 0.929<br>
-<sub>PyTorch · SAM2 · YOLO · TorchScript FP16 · <a href="https://github.com/kwonseongjae/Segment-anything-model2-SAM2_Real-Time-Inference-without-Chromakey">SAM2 단계 공개 구현</a></sub>
+<b>🎥 실시간 인물 분리·합성 앱</b><br>
+회사 프로젝트 · 2024.06~2025.12, 2026.11 후속 · 4명 팀 · 데이터셋·GPU 학습 실행·추론·후처리·앱 담당<br>
+FHD 출력 24~25→29.9fps · 설정 창 21→1초 · 이미지·마스크 10,037쌍 · 평균 정밀도 0.9292<br>
+<sub>PyTorch · CUDA · OpenCV · SAM2 · YOLO · PyQt5 · <a href="https://github.com/kwonseongjae/Segment-anything-model2-SAM2_Real-Time-Inference-without-Chromakey">SAM2 초기 실험 공개 구현</a></sub>
+</p>
+
+<p align="center">
+<b>📺 디지털 사이니지 광고 예약·심사 플랫폼</b><br>
+회사 프로젝트 · 2025.09~2026.05 · 4명 팀 · 웹 화면 8개 전체와 API 70여 개 구현<br>
+<sub>FastAPI · SQLAlchemy · MySQL · JavaScript</sub>
 </p>
 
 <p align="center">
