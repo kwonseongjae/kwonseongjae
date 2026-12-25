@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code 서브에이전트가 안 불릴 때 점검하는 순서: 위치·머리글·이름·도구 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/24) <sub>2026-12-26</sub>
 - [Claude Code hooks 사용법: 훅으로 명령 막기, 막히는 경우와 조용히 통과하는 경우 일곱 가지 확인](https://jacks-aiblog.tistory.com/23) <sub>2026-12-25</sub>
 - [블로그 다크모드 글자 대비: 낮은 대비 17곳을 3곳으로 고쳐 재어 본 기록](https://jacks-aiblog.tistory.com/22) <sub>2026-12-24</sub>
 - [블로그 표 모바일에서 읽게 하려면: 폭 360px에서 표 11개를 재어 본 기록](https://jacks-aiblog.tistory.com/21) <sub>2026-12-23</sub>
 - [블로그 발행 자동화: 발행기가 잘못된 원고를 발행 전에 막는 방법, 규칙 13가지를 일부러 어겨 본 기록](https://jacks-aiblog.tistory.com/20) <sub>2026-12-22</sub>
-- [블로그 자동화에서 하루 한 번 발행을 지키는 방법](https://jacks-aiblog.tistory.com/19) <sub>2026-12-22</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>
