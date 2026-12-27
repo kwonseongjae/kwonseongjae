@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
+- [codex exec 스크립트 실행: 읽기 전용에서 파일 없이 종료 코드 0이 나왔다](https://jacks-aiblog.tistory.com/26) <sub>2026-12-28</sub>
 - [Claude Code headless(-p) 스크립트 실행: 출력 형식과 종료 코드, 조용히 실패하는 경우를 확인한 기록](https://jacks-aiblog.tistory.com/25) <sub>2026-12-27</sub>
 - [Claude Code 서브에이전트가 안 불릴 때 점검하는 순서: 위치·머리글·이름·도구 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/24) <sub>2026-12-26</sub>
 - [Claude Code hooks 사용법: 훅으로 명령 막기, 막히는 경우와 조용히 통과하는 경우 일곱 가지 확인](https://jacks-aiblog.tistory.com/23) <sub>2026-12-25</sub>
 - [블로그 다크모드 글자 대비: 낮은 대비 17곳을 3곳으로 고쳐 재어 본 기록](https://jacks-aiblog.tistory.com/22) <sub>2026-12-24</sub>
-- [블로그 표 모바일에서 읽게 하려면: 폭 360px에서 표 11개를 재어 본 기록](https://jacks-aiblog.tistory.com/21) <sub>2026-12-23</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>
