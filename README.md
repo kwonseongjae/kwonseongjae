@@ -122,18 +122,18 @@ FHD 출력 24~25→29.9fps · 설정 창 21→1초 · 이미지·마스크 10,03
 <h3 align="center">📡 SJON · 1인 콘텐츠 운영</h3>
 
 **유튜브**
-- 셀럽파우치 픽: 셀럽 뷰티템 쇼츠
-- 셀럽잇템: 남녀 셀럽 애용품 쇼츠
-- 셰프치트키: 셰프 요리 비법·제품 비교 쇼츠
+- [셀럽파우치 픽](https://www.youtube.com/channel/UCkvhznMoeaKKDv7e6_cQ9Pg) · 셀럽 뷰티템 쇼츠
+- [셀럽잇템](https://www.youtube.com/channel/UC6Hi_r4oZbKpWxAOYQYzkMQ) · 남녀 셀럽 애용품 쇼츠
+- [셰프치트키](https://www.youtube.com/channel/UCBSWDZJG-DTlzChjIjSi-CA) · 셰프 요리 비법·제품 비교 쇼츠
 
 **SNS**
-- 셀럽파우치 픽: 셀럽 뷰티템 인스타·틱톡·스레드
-- MinaOops: 3D 가족 코미디 인스타·틱톡
+- 셀럽파우치 픽 · 셀럽 뷰티템 — [인스타그램](https://www.instagram.com/celebpouch_kr/) · [틱톡](https://www.tiktok.com/@celebpouch_kr) · [스레드](https://www.threads.com/@celebpouch_kr)
+- MinaOops · 3D 가족 코미디 — [인스타그램](https://www.instagram.com/minaoops.3d/) · [틱톡](https://www.tiktok.com/@minaoops_3d)
 
 **블로그**
-- SJ의 직접 돌려본 미국주식: 투자 실험·엑셀 도구 네이버 블로그
-- JACK의 주식투자 가이드: 증권사·ETF 정보 티스토리
-- Jack의 AI개발노트: AI 도구 사용 기록 티스토리
+- [SJ의 직접 돌려본 미국주식](https://blog.naver.com/seongjae0314) · 투자 실험·엑셀 도구 네이버 블로그
+- [JACK의 주식투자 가이드](https://jack-0314.tistory.com/) · 증권사·ETF 정보 티스토리
+- [Jack의 AI 개발노트](https://jacks-aiblog.tistory.com/) · AI 도구 사용 기록 티스토리
 
 <br>
 
