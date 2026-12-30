@@ -23,11 +23,11 @@ code:    github.com/kwonseongjae/ai-blog-automation
 - [블로그 발행기와 테스트 코드](https://github.com/kwonseongjae/ai-blog-automation)
 
 <!-- BLOG-POST-LIST:START -->
+- [git add 취소: 첫 커밋 전에는 git restore가 실패했다, 상황별 명령 4가지](https://jacks-aiblog.tistory.com/29) <sub>2026-12-31</sub>
 - [Apps Script 웹앱에서 Service Worker가 등록되지 않는 이유와 오프라인 대안](https://jacks-aiblog.tistory.com/28) <sub>2026-12-30</sub>
 - [session not created: Selenium에서 크롬 158에 드라이버 157은 되고 156은 막혔다](https://jacks-aiblog.tistory.com/27) <sub>2026-12-29</sub>
 - [codex exec 스크립트 실행: 읽기 전용에서 파일 없이 종료 코드 0이 나왔다](https://jacks-aiblog.tistory.com/26) <sub>2026-12-28</sub>
 - [Claude Code headless(-p) 스크립트 실행: 출력 형식과 종료 코드, 조용히 실패하는 경우를 확인한 기록](https://jacks-aiblog.tistory.com/25) <sub>2026-12-27</sub>
-- [Claude Code 서브에이전트가 안 불릴 때 점검하는 순서: 위치·머리글·이름·도구 설정을 하나씩 어겨 본 기록](https://jacks-aiblog.tistory.com/24) <sub>2026-12-26</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br>
